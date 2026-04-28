@@ -1,0 +1,5 @@
+model,accuracy,precision,recall,f1,roc_auc,predicted_positive_rate
+Random Forest,0.96,1.0,0.7,0.824,0.989,0.093
+Logistic Regression,0.76,0.357,1.0,0.526,0.902,0.373
+Heuristic Baseline,0.72,0.323,1.0,0.488,,0.413
+Majority Baseline,0.867,0.0,0.0,0.0,,0.0

@@ -1,0 +1,11 @@
+address_clean,price,area_sqft,bedrooms,baths_num,building_age,price_per_sqft,distance_to_rice,lat,lon,suitable_proxy,suitability_prob,pred_label,recommendation_reason
+"Cambridge St Houston, TX",1400,988,2,1.5,43,1.417004048582996,0.8440778435324049,29.7097481,-95.3913068,1,0.9858884161573891,1,"lower price, close to Rice, larger area, newer building"
+"N Stadium Dr Houston, TX",1410,972,2,1.0,46,1.4506172839506173,1.896358441728745,29.6938027,-95.4079681,1,0.9817360621441439,1,"lower price, close to Rice, larger area"
+"N Stadium Dr Houston, TX",1450,972,2,1.0,46,1.491769547325103,1.896358441728745,29.6938027,-95.4079681,1,0.9806793936155938,1,"lower price, close to Rice, larger area"
+"N Stadium Dr Houston, TX",1450,972,2,1.0,46,1.491769547325103,1.896358441728745,29.6938027,-95.4079681,1,0.9806793936155938,1,"lower price, close to Rice, larger area"
+"El Paseo St Houston, TX",1400,925,2,2.0,42,1.5135135135135136,2.182391512386469,29.6889377,-95.392411,1,0.9777471614941515,1,"lower price, close to Rice, newer building"
+"Hepburn St Houston, TX",1200,948,2,1.0,43,1.2658227848101269,2.029141304742615,29.6917717,-95.3896335,1,0.9776512080507475,1,"lower price, close to Rice, newer building"
+"El Paseo St Houston, TX",1200,964,2,1.0,45,1.2448132780082988,2.182391512386469,29.6889377,-95.392411,1,0.9769675668100433,1,"lower price, close to Rice, larger area"
+"Hepburn Street Houston, TX",1300,934,1,1.5,43,1.39186295503212,2.029141304742615,29.6917717,-95.3896335,1,0.9741074255787429,1,"lower price, close to Rice, newer building"
+"El Paseo St Houston, TX",1350,925,2,2.0,42,1.4594594594594594,2.182391512386469,29.6889377,-95.392411,1,0.9729988229919504,1,"lower price, close to Rice, newer building"
+"El Paseo St Houston, TX",1200,943,1,1.5,42,1.2725344644750796,2.182391512386469,29.6889377,-95.392411,1,0.9696620231647317,1,"lower price, close to Rice, newer building"
